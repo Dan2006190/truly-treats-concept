@@ -8,4 +8,4 @@ The project is verified locally using Node 24 and Chromium.
 - Desktop and mobile screenshots inspected. Static hero and all catalogue image assets are served locally. No videos.
 - Build output is ready for a GitHub Pages project path, including `.nojekyll`.
 
-Public deployment verification will be performed after repository creation is approved.
+Public deployment verified at https://dan2006190.github.io/truly-treats-concept/ on 17 December 2026. HTTP 200 and the complete browser QA suite passed against the live GitHub Pages site (76 responsive route checks, zero console or HTTP errors).
