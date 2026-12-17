@@ -1,0 +1,106 @@
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 700 800;
+  font-display: swap;
+  src: url(../assets/fonts/exo2-cyrillic-ext.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 700 800;
+  font-display: swap;
+  src: url(../assets/fonts/exo2-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 700 800;
+  font-display: swap;
+  src: url(../assets/fonts/exo2-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 700 800;
+  font-display: swap;
+  src: url(../assets/fonts/exo2-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../assets/fonts/manrope-cyrillic-ext.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../assets/fonts/manrope-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../assets/fonts/manrope-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../assets/fonts/manrope-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+/* Static adaptation of the original cinematic hero for wholesale bakery. */
+.cinematic, .cinematic-bridge {
+  --cinematic-paper: #fbf5f8;
+  --cinematic-display: 'Cormorant Garamond',Georgia,serif;
+  --cinematic-text: Manrope,'Segoe UI',sans-serif;
+}
+.bakery-hero {
+  min-height: clamp(520px, 78svh, 880px);
+  display: grid; align-items: center; position: relative; isolation: isolate;
+  overflow: clip; color: #fff7fb; background: #1e1420;
+}
+.bakery-hero .cinematic-scene { position: absolute; inset: 0; z-index: -1; }
+.bakery-hero-photo { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.bakery-hero-tone {
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg,#160d18eb 0%,#251827a8 36%,#2a172b35 65%,transparent 100%);
+}
+.bakery-hero-content { position: relative; z-index: 1; padding-block: 64px; }
+.bakery-hero-content .cinematic-eyebrow {
+  color: #f8c8df; font: 700 .72rem/1.4 var(--cinematic-text); letter-spacing: .16em;
+  margin-bottom: 20px; max-width: 38rem;
+}
+.bakery-hero h1 { max-width: 730px; font: 600 clamp(64px,8.8vw,132px)/.78 var(--cinematic-display); letter-spacing: -.035em; margin: 0 0 28px; }
+.bakery-hero-lead { width: min(100%,480px); font: 500 clamp(15px,1.35vw,19px)/1.65 var(--cinematic-text); color: #f8e3ed; margin-bottom: 28px; }
+.bakery-hero .btn.secondary { border-color: #fff7eea0; color: #fff7ee; background: #2c182a30; }
+.bakery-hero .btn.secondary:hover { background:#452039; }
+.bakery-hero-note { font: 600 .69rem/1.4 var(--cinematic-text); letter-spacing: .10em; text-transform: uppercase; color: #e9bfda; margin-top: 30px; }
+.public-shell .bakery-facts { background: #f2dae8; color: #513043; border-color: #dec0d3; }
+.public-shell .bakery-facts .facts-inner > * { border-color: #dec0d3; }
+.public-shell .bakery-facts span { color: #865971; }
+@media(max-width:760px) {
+  .bakery-hero { min-height: 690px; align-items: end; }
+  .bakery-hero-photo { object-position: 65% center; }
+  .bakery-hero-tone { background: linear-gradient(0deg,#180d19f5 9%,#2b172bb4 48%,#23152645 78%,transparent); }
+  .bakery-hero-content { padding-block: 48px; }
+  .bakery-hero h1 { font-size: clamp(56px,13vw,84px); margin-bottom:20px; }
+  .bakery-hero-note { margin-top: 22px; }
+  .bakery-facts .facts-inner { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:395px) { .bakery-hero .actions { align-items: stretch; flex-direction: column; } }
